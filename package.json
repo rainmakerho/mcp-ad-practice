@@ -1,0 +1,22 @@
+{
+  "name": "mcp-azure-ad-broker",
+  "version": "1.0.0",
+  "description": "OAuth 2.0 broker that enables MCP Inspector to authenticate with Azure AD during local development",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

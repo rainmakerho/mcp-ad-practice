@@ -1,0 +1,14 @@
+@McpServer_HostAddress = http://localhost:5000
+
+POST {{McpServer_HostAddress}}/mcp
+Content-Type: application/json
+Authorization: Bearer YOUR_ACCESS_TOKEN
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/list",
+  "params": {}
+}
+
+###
